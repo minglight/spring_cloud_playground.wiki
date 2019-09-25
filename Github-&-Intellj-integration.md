@@ -5,5 +5,5 @@ Steps:
 * Create project in Intellij (With Spring initializer)
 * Link spring project to the created github project
   * In Intellij -> VCS -> Git -> Remotes
-  ![git remote](images/git_remote.png)
+  ![git remote](https://github.com/minglight/spring_cloud_playground/wiki/images/git_remote.png)
 *     
