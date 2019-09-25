@@ -1,6 +1,6 @@
 **Github Training**
 * [Github integration](https://github.com/minglight/spring_cloud_playground/wiki/Github-&-Intellj-integration)
-* [Second Page |Second]
+* [[Second Page |Second]]
 * [[Github Wiki Sidebar & footer]]
 
 
