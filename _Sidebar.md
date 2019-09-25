@@ -1,5 +1,5 @@
 **Github Training**
-* [[Github-&-Intellj-integration]]
+* [Github integration](https://github.com/minglight/spring_cloud_playground/wiki/Github-&-Intellj-integration)
 * [[Deployments]]
 
 
