@@ -1,5 +1,5 @@
 **Github Training**
-* [[Github & Intellj integration]]
+* [[Github-&-Intellj-integration]]
 * [[Deployments]]
 
 
@@ -9,5 +9,5 @@
 
 
 **Development**
-* [[Datastream|DstrDevelopment]]
-* [[Dispatcher|DptcDevelopment]]
+* [[Hello|Hello name]]
+* [[World|World Name]]
