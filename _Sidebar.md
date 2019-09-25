@@ -2,7 +2,7 @@
 * [Github integration](https://github.com/minglight/spring_cloud_playground/wiki/Github-&-Intellj-integration)
 * [[Second Page |Second]]
   * [[Inner Page | SecondInner]]
-* [[Github Wiki & Wiki_Tutorial]]
+* [[Github Wiki | Wiki_Tutorial]]
 
 
 
